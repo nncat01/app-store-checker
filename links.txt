@@ -91,3 +91,4 @@ https://apps.apple.com/ru/app/id6766808407 commit: Умный Дом Сбера
 6812868768 commit: VK
 1132469380 commit: Дом.РУ
 6833381573 commit: Звук
+https://apps.apple.com/ru/app/id6836889555 commit: Вжух
